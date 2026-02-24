@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "email-reports"
+version = "0.1.0"
+description = "Pluggable Outlook mail analysis reports"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+email-reports = "email_reports.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["email_reports*"]

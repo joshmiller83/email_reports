@@ -1,0 +1,15 @@
+{
+  "plugin": "uptime_robot",
+  "db_path": "~/Library/Group Containers/UBF8T346G9.Office/Outlook/Outlook 15 Profiles/Main Profile/Data/Outlook.sqlite",
+  "out_dir": "outputs/uptime_robot",
+  "days": 60,
+  "as_of": null,
+  "limit": null,
+  "plugin_options": {
+    "sender_contains": [
+      "uptimerobot.com"
+    ],
+    "duplicate_window_minutes": 2,
+    "wave_min_domains": 2
+  }
+}
